@@ -4,6 +4,12 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.1 — Sinkronisasi Otomatis Master Wilayah dari SIPP & Pembersihan Skema Replikasi
+- **Sinkronisasi Otomatis Master Wilayah Nasional (Baca-Saja SIPP):** Saat satuan kerja pengadopsi memilih kabupaten yurisdiksi di menu Pengaturan atau menjalankan instalasi awal, ASTIPA kini otomatis mengisi nama lengkap provinsi, kabupaten/kota, kecamatan, hingga desa/kelurahan langsung dari tabel referensi resmi SIPP secara baca-saja tanpa memerlukan berkas daftar wilayah eksternal.
+- **Perbaikan Keselarasan Skema & Pembersihan Tabel Lama:** Memperbaiki pengisian kode provinsi pada daftar kabupaten untuk kompatibilitas mode ketat basis data serta membersihkan tabel wilayah tunggal lama yang sudah tidak digunakan.
+
+---
+
 ## Versi 3.5.0 — Analitik Bawaan 100% Lokal Deterministik, Peningkatan UX Pencarian & Tampilan Tersimpan, serta Konsistensi Hak Cipta Penuh
 - **Mesin Analitik 100% Lokal Deterministik (Mandiri & Patuh UU PDP Penuh):** Seluruh komponen pratinjau antarmuka eksperimental telah dihapus tuntas sehingga ASTIPA 100% menjalankan mesin analisis statistik lokal deterministik di server satuan kerja tanpa ketergantungan layanan eksternal, lengkap dengan penyegaran panduan pengguna, buku pedoman PDF, dan uji regresi otomatis.
 - **Peningkatan Kemudahan Pakai Dasbor (UX Gelombang 1 & 2):** Menambahkan pencarian cerdas deteksi otomatis (NIK, nomor perkara, akta cerai, nama pihak), pencarian perintah cepat berbahasa Indonesia (`Ctrl+K`), kamus istilah peradilan kontekstual, sinkronisasi filter ke tautan URL siap salin, tampilan filter tersimpan per pengguna, tombol urungkan filter, serta pita perhatian eksekutif pada halaman Ikhtisar.
