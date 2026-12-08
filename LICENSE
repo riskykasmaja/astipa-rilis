@@ -1,0 +1,49 @@
+HAK CIPTA & LISENSI PEMANFAATAN KELEMBAGAAN
+ASTIPA — Analitik Statistik Pengadilan Agama
+
+Hak Cipta © 2025–2026 Pengadilan Agama Sanggau (Mahkamah Agung Republik Indonesia).
+Pencipta (Hak Moral): Risky Kasmaja & Tim Inovasi Pengadilan Agama Sanggau.
+Pencatatan Hak Cipta DJKI: Disiapkan untuk pencatatan Program Komputer sesuai docs/legal/PANDUAN_PENDAFTARAN_DJKI.md.
+
+Dilindungi berdasarkan Undang-Undang Republik Indonesia Nomor 28 Tahun 2014
+tentang Hak Cipta (Pasal 5, Pasal 7, Pasal 35, dan Pasal 40 ayat (1) huruf s — Program Komputer).
+
+1. IZIN REPLIKASI & PEMANFAATAN KELEMBAGAAN (BEBAS BIAYA)
+   Pengadilan Agama Sanggau selaku Pemegang Hak Cipta memberikan izin non-eksklusif,
+   tanpa royalti, dan berlaku secara nasional kepada seluruh satuan kerja di lingkungan
+   Mahkamah Agung Republik Indonesia (Pengadilan Agama, Mahkamah Syar'iyah, Pengadilan
+   Tinggi Agama, dan Direktorat Jenderal Badan Peradilan Agama) untuk memasang,
+   mereplikasi, menjalankan, dan mengonfigurasi ASTIPA guna kepentingan pelayanan
+   publik dan Sistem Pemerintahan Berbasis Elektronik (SPBE). Instansi pemerintah
+   mitra terkait diberi hak akses pemanfaatan layanan portal/dasbor statistik sesuai
+   ruang lingkup Nota Kesepahaman (MoU) atau Perjanjian Kerja Sama (PKS) yang aktif,
+   bukan izin redistribusi kode sumber. Seluruh pemanfaatan tunduk pada ketentuan wajib:
+   a. Tetap mencantumkan pemberitahuan Hak Cipta, identitas Pencipta (Hak Moral), serta
+      penanda replikasi satuan kerja secara utuh;
+   b. Mematuhi prinsip akses khusus baca-saja (100% Read-Only) terhadap basis data SIPP
+      serta ketentuan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi
+      (UU PDP) dan SK KMA Nomor 2-144/KMA/SK/VIII/2022;
+   c. Tidak memperjualbelikan atau mengkomersialkan perangkat lunak ini maupun versi
+      turunannya oleh pihak mana pun tanpa izin tertulis dari Pemegang Hak Cipta;
+   d. Satuan kerja pengadopsi di lingkungan Mahkamah Agung RI diizinkan melakukan
+      konfigurasi dan penyesuaian teknis lokal (identitas satker, pemetaan data lokal,
+      dan tata kelola instansi) sepanjang mempertahankan pemberitahuan Hak Cipta,
+      atribusi Hak Moral Pencipta, penanda integritas inti, dan seluruh pemberitahuan
+      lisensi pihak ketiga; redistribusi hasil modifikasi bersifat tertutup untuk
+      kepentingan internal peradilan dan dilarang dikomersialkan.
+
+2. KOMPONEN PIHAK KETIGA
+   Perangkat lunak ini memanfaatkan pustaka sumber terbuka, tipografi terbuka, serta
+   layanan data peta pihak ketiga yang tetap tunduk pada lisensi aslinya masing-masing
+   (MIT, Apache-2.0, BSD-2/3-Clause, ISC, EDL-1.0, 0BSD, Unlicense, BlueOak-1.0.0,
+   SIL OFL 1.1, ODbL, LGPL-2.1, LGPL-3.0, serta perkakas build-time MPL-2.0) sebagaimana
+   dirinci secara lengkap dalam berkas THIRD_PARTY_NOTICES.md. Salinan resmi
+   LICENSES/GPL-3.0.txt disertakan semata-mata sebagai teks pendamping wajib sesuai
+   LGPL-3.0 §4 bagi pustaka pihak ketiga dompdf/php-svg-lib dan tidak mengubah maupun
+   menggantikan ketentuan lisensi ASTIPA.
+
+3. PENYANGKALAN (DISCLAIMER)
+   Perangkat lunak disediakan "sebagaimana adanya" ("AS IS") tanpa jaminan tersurat
+   maupun tersirat. Pengelola satuan kerja pengadopsi bertanggung jawab penuh atas
+   konfigurasi keamanan server, pengelolaan kunci rahasia (APP_KEY), pembatasan hak
+   akses basis data, dan kepatuhan regulasi operasional setempat.
