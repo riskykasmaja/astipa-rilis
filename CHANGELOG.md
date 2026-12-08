@@ -4,6 +4,13 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.2 — Penguatan Proteksi Arsip Pembaruan, Persistensi Mode Pembaruan & Perbaikan Akurasi Analitik
+- **Penguatan Pemeriksaan Keamanan Arsip Pembaruan:** Memperbaiki pemeriksaan atribut tautan simbolis pada ekstraktor arsip bawaan agar perlindungan keamanan paket pembaruan berjalan penuh pada seluruh konfigurasi peladen bersama maupun mandiri.
+- **Persistensi Sakelar Mode Pembaruan Sistem:** Memperbaiki penyimpanan pilihan mode pembaruan (*Notifikasi*, *Otomatis*, *Manual*) di menu Pengaturan agar selalu tersimpan permanen.
+- **Perbaikan Akurasi Analitik & Performa Dasbor:** Memperbaiki penetapan kelompok usia dominan pada analisis sosio-demografi, menjaga ketahanan filter kuota saat parameter tidak baku, menambahkan nilai bawaan aman pada narasi ikhtisar, serta menstabilkan cache daftar kecamatan di dasbor.
+
+---
+
 ## Versi 3.5.1 — Sinkronisasi Otomatis Master Wilayah dari SIPP & Pembersihan Skema Replikasi
 - **Sinkronisasi Otomatis Master Wilayah Nasional (Baca-Saja SIPP):** Saat satuan kerja pengadopsi memilih kabupaten yurisdiksi di menu Pengaturan atau menjalankan instalasi awal, ASTIPA kini otomatis mengisi nama lengkap provinsi, kabupaten/kota, kecamatan, hingga desa/kelurahan langsung dari tabel referensi resmi SIPP secara baca-saja tanpa memerlukan berkas daftar wilayah eksternal.
 - **Perbaikan Keselarasan Skema & Pembersihan Tabel Lama:** Memperbaiki pengisian kode provinsi pada daftar kabupaten untuk kompatibilitas mode ketat basis data serta membersihkan tabel wilayah tunggal lama yang sudah tidak digunakan.
