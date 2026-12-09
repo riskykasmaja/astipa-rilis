@@ -177,10 +177,10 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
-## Versi 2.5.0 — Identitas Visual Badan Peradilan Agama & Laporan Cetak Resmi
-- **Tampilan Khas Peradilan Agama:** Menyeragamkan perpaduan warna hijau zamrud dan emas khas Badan Peradilan Agama Mahkamah Agung RI di seluruh halaman, sekaligus menata ulang bilah menu samping agar ringkas dan bebas tumpang tindih.
+## Versi 2.5.0 — Identitas Visual Peradilan Agama & Laporan Cetak Resmi
+- **Tampilan Khas Peradilan Agama:** Menyeragamkan perpaduan warna hijau zamrud dan emas khas peradilan agama di seluruh halaman, sekaligus menata ulang bilah menu samping agar ringkas dan bebas tumpang tindih.
 - **Statistik Halaman Depan yang Utuh:** Bagian Seputar Perkara menghitung seluruh jenis perkara pilihan satuan kerja, menampilkan tiga perkara terbanyak pada kartu utama, dan merangkum sisanya dalam rincian interaktif.
-- **Laporan Cetak Standar Mahkamah Agung RI:** Unduhan dokumen cetak resmi dilengkapi kop surat satuan kerja, garis ganda hijau-emas, tanggal berformat Indonesia, pernyataan kepatuhan privasi, dan kolom pengesahan elektronik.
+- **Format Laporan Cetak Resmi Satuan Kerja:** Unduhan dokumen cetak resmi dilengkapi kop surat satuan kerja, garis ganda hijau-emas, tanggal berformat Indonesia, pernyataan kepatuhan privasi, dan kolom pengesahan elektronik.
 - **Kontrol Pembaruan Terpusat:** Administrator pengadilan memperoleh menu pengaturan pembaruan versi stabil tanpa mengganggu data maupun gambar milik satuan kerja.
 
 ---
