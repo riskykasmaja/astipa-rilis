@@ -4,6 +4,13 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.3 — Penguatan Keamanan Berlapis (Autentikasi, RBAC, Rate-Limiting & Minimisasi Data UU PDP)
+- **Isolasi Akses & Kewenangan Buka Masking:** Menolak metode HTTP selain `GET`/`POST` dan mengunci atribusi `as_instansi` di register buka masking, membatasi perubahan konfigurasi jaringan *remote* SIPP serta operasi DDL skema khusus untuk Administrator, memvalidasi cakupan kabupaten/kota pada pembaruan MoU mitra, dan mewajibkan pergantian kata sandi saat login pertama (`force_reset`) untuk akun yang baru dibuat Administrator.
+- **Penguatan Sesi, 2FA & Pemulihan Akun:** Memblokir perpanjangan sesi usang pada rotasi ID sesi berkala, melarang reset 2FA terhadap akun sendiri lewat jalur darurat admin serta mewajibkan verifikasi OTP segar sekali pakai, menonaktifkan perubahan otomatis kebijakan global 2FA oleh non-Administrator, mengikat sidik jari sesi seketika pasca-login, mencabut token perubahan email tertunda ketika kata sandi direset/diubah, dan mencegah enumerasi email pada akun mitra.
+- **Rate-Limiting Atomik & Minimisasi Cache PDP:** Memperbaiki celah deteksi pencarian data sensitif ketika parameter `search_mode` dikosongkan pada instansi mitra, menjadikan pencatatan batas laju (*rate limiter*) atomik dan *fail-closed* untuk bucket autentikasi kritis, membatasi pengajuan kuota tambahan tertunda maksimal 3 per hari, menghapus penyimpanan sementara daftar perkara mentah dari cache gerbang publik, serta menggunakan kelas pengecualian domain aman dan penulisan berkas gambar unggahan secara atomik.
+
+---
+
 ## Versi 3.5.2 — Penguatan Proteksi Arsip Pembaruan, Persistensi Mode Pembaruan & Perbaikan Akurasi Analitik
 - **Penguatan Pemeriksaan Keamanan Arsip Pembaruan:** Memperbaiki pemeriksaan atribut tautan simbolis pada ekstraktor arsip bawaan agar perlindungan keamanan paket pembaruan berjalan penuh pada seluruh konfigurasi peladen bersama maupun mandiri.
 - **Persistensi Sakelar Mode Pembaruan Sistem:** Memperbaiki penyimpanan pilihan mode pembaruan (*Notifikasi*, *Otomatis*, *Manual*) di menu Pengaturan agar selalu tersimpan permanen.
