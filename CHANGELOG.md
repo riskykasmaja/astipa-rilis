@@ -4,6 +4,13 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.24 — Optimasi Paket Rilis Hosting (~4x Lebih Ringkas), Cache Video 1 Tahun, & Pembaruan Skrinsut 4 Buku Panduan
+- **Optimasi Ukuran Paket Rilis Hosting:** Mengecualikan berkas pengembangan, tangkapan layar mentah, dan arsip buku panduan versi lama dari paket distribusi hosting sehingga ukuran paket menyusut drastis dan proses pembaruan otomatis di satuan kerja berjalan jauh lebih cepat.
+- **Performa & Cache Media:** Menambahkan kebijakan cache 1 tahun untuk media video beranda/login/sidebar, dimensi eksplisit pada logo masthead, kompresi gambar hero seluler, serta membersihkan tautan ganda pada tampilan seluler.
+- **Pembaruan 4 Buku Panduan Resmi PDF (`v3.5.24`):** Memutakhirkan seluruh buku panduan resmi dengan tangkapan layar antarmuka terbaru.
+
+---
+
 ## Versi 3.5.23 — Penyempurnaan Responsif Seluler, Netralisasi Box Pengaturan, & Pembersihan Widget Verifikasi Masuk
 - **Responsif Seluler & Tata Letak Beranda:** Mencegah tabrakan antara logo ASTIPA dan tombol Masuk Portal pada layar ponsel, mengembalikan alur gulir natural pada perangkat seluler sambil mempertahankan 3 layar penuh pada desktop, serta memperbesar area sentuh tautan navigasi gulir.
 - **Poles Antarmuka Pengaturan & Halaman Masuk:** Menetralkan latar kotak hijau muda pada tab Pengaturan Sistem agar serasi di mode terang maupun gelap, serta menghapus kotak pembungkus dan label berlebih di sekitar widget verifikasi keamanan pada halaman masuk.
