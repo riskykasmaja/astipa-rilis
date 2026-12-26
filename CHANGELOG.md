@@ -4,6 +4,14 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.26 — Filter Multi-Select Klasifikasi & Desa, Target Satker Dinamis, Peta Mode Gelap Bebas API Key, & Halaman Verifikasi Editorial
+- **Filter Multi-Select & Desa / Kelurahan:** Klasifikasi Perkara kini mendukung pemilihan multi-jenis (`IN (...)` dengan validasi RBAC/Casbin per item) dan filter Desa / Kelurahan dikembalikan pada bar filter utama — tersinkron penuh ke ekspor Excel & PDF.
+- **Target Rasio Penyelesaian per Satker:** Metrik `Target SEMA 85%` diganti menjadi `Target Satker {N}%` yang dapat dikonfigurasi secara persisten di server melalui Pengaturan Sistem (`50%–100%`, default `85%`), serta menghapus duplikasi metrik SEMA & memperbaiki bug `7370%` pada Sorotan Prioritas.
+- **Peta Sebaran Wilayah & Mode Gelap:** Mengganti tile CARTO mode gelap (`API KEY REQUIRED`) dengan OpenStreetMap gratis + raster dark paint, menambah pencarian cepat kecamatan, popup transparan ber-blur dengan tombol tutup besar + dukungan tombol `Esc`, serta memperbaiki lebar sidebar saat diciutkan.
+- **Kepatuhan Dispensasi Kawin & Halaman Verifikasi (`/verify`):** Memisahkan Calon Mempelai dan Pemohon Orang Tua/Wali pada ekspor PDF & Excel (PERMA No. 5/2019), serta memutakhirkan halaman `/verify` dengan masthead gelap, ledger editorial bersih, dan footer kaca transparan.
+
+---
+
 ## Versi 3.5.25 — Penyempurnaan Beranda Publik, 17 Foto Kartu Perkara 9:16, Alasan Perkara Non-Cerai SIPP, & Ekspor PDF Register Lengkap
 - **Beranda Publik & Statistik Perkara:** Grafik tren bulanan monotone cubic dengan area fill & titik data bulanan, dropdown tahun pembanding flat institutional, tabel 4 kolom CSS Grid rapi, 3 kartu foto ber-accordion dengan rincian rata-rata/bulan serta sebaran hingga 5 kabupaten/kota dinamis, modal *Cek detail* kaca zamrud transparan, Hero Slide 2 baru bebas artefak, serta optimasi `poster` & `prefers-reduced-motion` untuk koneksi daerah.
 - **17 Foto Kartu Perkara Netral (9:16):** Seluruh 17 klasifikasi perkara kini menggunakan seri fotografi *editorial still-life* 9:16 yang seragam, bebas wajah (aman UU PDP), dan bebas teks/logo satker (siap replikasi seluruh PA se-Indonesia).
