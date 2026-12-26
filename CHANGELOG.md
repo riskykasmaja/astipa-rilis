@@ -4,6 +4,144 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.23 — Penyempurnaan Responsif Seluler, Netralisasi Box Pengaturan, & Pembersihan Widget Verifikasi Masuk
+- **Responsif Seluler & Tata Letak Beranda:** Mencegah tabrakan antara logo ASTIPA dan tombol Masuk Portal pada layar ponsel, mengembalikan alur gulir natural pada perangkat seluler sambil mempertahankan 3 layar penuh pada desktop, serta memperbesar area sentuh tautan navigasi gulir.
+- **Poles Antarmuka Pengaturan & Halaman Masuk:** Menetralkan latar kotak hijau muda pada tab Pengaturan Sistem agar serasi di mode terang maupun gelap, serta menghapus kotak pembungkus dan label berlebih di sekitar widget verifikasi keamanan pada halaman masuk.
+- **Pembaruan 4 Buku Panduan Resmi PDF:** Memutakhirkan seluruh buku panduan resmi ke edisi 3.5.23.
+
+---
+
+## Versi 3.5.22 — Beranda 3 Layar Penuh dengan Hero Video Ambient, Navbar & Login Kaca Transparan, Sidebar Ambient, & SEO 100
+- **Beranda Publik 3 Layar Penuh & Hero Video Ambient:** Menata ulang beranda publik menjadi tiga layar penuh yang rapi (Beranda Hero, Seputar Perkara, dan Instansi Mitra beserta Footer) dengan navigasi gulir halus, animasi ikon gulir di setiap layar, tiga video ambient ringan untuk perangkat desktop (otomatis berganti saat selesai diputar) dengan gambar cepat untuk perangkat seluler, menu slide vertikal di sisi kiri, serta navbar transparan di atas hero yang dilengkapi animasi logo transparan penuh.
+- **Halaman Masuk, Footer, & Modal Dokumentasi Kaca Transparan:** Menghadirkan kartu masuk, footer beranda dan halaman masuk, serta jendela dokumentasi (Keamanan Sistem, Privasi & UU PDP, Hak Cipta & Lisensi, Panduan Fitur, dan Riwayat Versi) bergaya kaca gelap transparan yang tetap tajam dibaca, didukung video latar ambient tanpa jeda pada halaman masuk.
+- **Sidebar Dasbor Ambient & Optimasi Performa/SEO:** Menambahkan latar video ambient bergerak halus bertema transformasi berkas menuju data digital aman pada sidebar dasbor yang terkunci rapi di layar, menyelaraskan sorotan tombol menu aktif bergaya kaca beraksen emas, menghaluskan pergerakan deretan instansi mitra, menambahkan berkas petunjuk indeks peramban untuk skor SEO 100, serta memutakhirkan empat buku panduan resmi PDF ke edisi 3.5.22.
+
+---
+
+## Versi 3.5.21 — Poles Visual Beranda, Animasi Masthead Reveal, Hero PTSP & Merah Putih, & Tata Letak Panel MoU
+- **Animasi Masthead & Proporsi Navbar:** Memperbesar dan menyempurnakan animasi reveal logo ASTIPA pada navbar beranda publik dengan latar putih menyatu sempurna serta logo putih-emas pada footer Zamrud gelap.
+- **Poles Beranda Publik & Hero:** Menambahkan Bendera Merah Putih pada foto gedung prototipe Pengadilan Agama, memperbarui visual layanan PTSP Pengadilan Agama, membersihkan indikator pill atas dan titik kuning pada hero, menghapus kotak tanda tambah pada tiga kartu perkara utama, serta menyelaraskan latar seksi Instansi Mitra menjadi putih bersih tanpa garis batas.
+- **Perbaikan Antarmuka Dasbor & Tata Kelola MoU:** Memperbaiki pemotongan nama akun pada bilah atas, merapikan judul halaman masuk menjadi dua baris seimbang, serta memperbarui panel Masa Berlaku MoU dengan filter sejajar, sakelar aktif/nonaktif ringkas, dan baris tombol simpan yang rapi.
+
+---
+
+## Versi 3.5.20 — Identitas Brand Baru ASTIPA, Animasi Masthead & Login, Visual Hero Prototipe PA, & Koreksi Logika Perkara
+- **Pembaruan Identitas Brand Menyeluruh:** Menghadirkan logo ASTIPA baru berdesain datar geometris (huruf A Zamrud dengan segitiga 3 simpul data Emas) di seluruh antarmuka (header, sidebar, halaman masuk, footer, favicon, laporan PDF, dan materi cetak/panduan), dilengkapi animasi masthead ringan pada beranda publik serta video latar ambient pada halaman masuk yang menghormati preferensi pengurangan gerak.
+- **Visual Hero Umum Prototipe Pengadilan Agama:** Memperbarui tiga gambar utama beranda menjadi visual umum berstandar prototipe gedung Pengadilan Agama Mahkamah Agung RI, ruang koordinasi analitik, dan layanan publik (PTSP) berseragam Batik Mahkamah Agung RI agar siap direplikasi di seluruh satuan kerja.
+- **Koreksi Akurasi Hukum Acara Perkara:** Menyelaraskan urutan pihak pada Cerai Gugat (Istri sebagai Penggugat pada baris pertama) dan Cerai Talak (Suami sebagai Pemohon pada baris pertama), membedakan pemisah pihak kontensius (*lawan*) dan permohonan (*&*), menampilkan orang tua/wali pemohon pada Register Induk Dispensasi Kawin sambil mempertahankan analitik pada calon mempelai, mengkhususkan penanda inisiator hanya untuk perkara perceraian, menangkap Pemohon II pada perkara permohonan, serta menempatkan Izin Poligami sebagai perkara kontensius.
+- **Penyempurnaan Antarmuka & 4 Buku Panduan Resmi:** Menyembunyikan scrollbar horizontal pada marquee instansi mitra, meringkas judul tab peramban menjadi `ASTIPA`, serta memutakhirkan empat buku panduan resmi PDF ke edisi terbaru.
+
+---
+
+## Versi 3.5.19 — Penguatan Keamanan Maksimum, Penyempurnaan Antarmuka 5 Fase, Laporan Cetak Eksekutif 2 Halaman, & 4 Buku Panduan Resmi
+- **Penguatan Keamanan Maksimum & Autentikasi Dua Faktor (2FA):** Meningkatkan kekuatan kode pemulihan darurat 2FA menjadi 64-bit, mewajibkan konfirmasi kata sandi saat ini untuk pembuatan ulang maupun penonaktifan 2FA dengan pembatasan percobaan, serta menghapus bersih kunci rahasia dan kode pemulihan saat 2FA dinonaktifkan.
+- **Perlindungan Lapisan Server, Sinkronisasi, & Federasi:** Menambahkan header keamanan isolasi sumber daya, menyembunyikan informasi versi server, memperketat perlindungan direktori internal, memperketat penyaringan kueri pada sinkronisasi mirror satu arah, membatasi beban payload federasi, serta memperkuat perlindungan hak akses dan sanitasi tautan.
+- **Penyempurnaan Antarmuka & Pengalaman Pengguna:** Menyelaraskan tampilan datar dan editorial pada mode terang, gelap, dan kontras tinggi, meningkatkan aksesibilitas serta tampilan perangkat seluler, dan menyamakan validasi masukan di sisi peramban maupun server.
+- **Laporan Cetak Eksekutif 2 Halaman:** Menghadirkan laporan cetak eksekutif 2 halaman dengan grafik vektor tajam yang mengikuti seluruh filter aktif serta membersihkan komponen usang yang tidak lagi dipakai.
+- **Pembaruan 4 Buku Panduan Resmi:** Memutakhirkan empat buku panduan resmi PDF beserta daftar rilis agar selaras dengan seluruh peningkatan keamanan dan antarmuka terbaru.
+
+---
+
+## Versi 3.5.18 — Laporan PDF A4 Portrait, Idle Sesi 15 Menit, Bahasa Umum, & Perapian Konfigurasi
+- **Laporan PDF A4 Portrait Resmi:** Mengubah orientasi ekspor PDF ke A4 Portrait agar ruang baca lebih lega, proporsional, dan rapi saat dicetak maupun diarsipkan.
+- **Pengetatan Idle Sesi (15 Menit):** Menurunkan batas waktu tidak aktif sesi dari 60 menit menjadi 15 menit (dapat diatur melalui `SESSION_IDLE_TIMEOUT` antara 5–60 menit).
+- **Penyederhanaan Istilah & Perbaikan Tombol Filter:** Mengganti istilah teknis `LI.PA.8` menjadi bahasa umum (*Alasan Utama Resmi*), menghapus tombol `Ringkas` ganda pada bilah filter dasbor, serta menetralkan warnanya.
+- **Perapian Contoh Konfigurasi:** Menyusun ulang berkas contoh lingkungan sehingga hanya memuat variabel yang masih aktif dan berlaku.
+
+---
+
+## Versi 3.5.17 — Akselerasi Basis Data Snapshot Terindeks (16x–96x Lebih Cepat) & Pembaruan 4 Buku Panduan Resmi
+- **Akselerasi Muat Halaman via Snapshot Terindeks:** Menambahkan pembangunan ulang tabel snapshot perkara terindeks secara atomik tanpa henti layanan pada setiap siklus sinkronisasi dan penyegaran data, sehingga kueri beranda dan dasbor meningkat kecepatannya 16 hingga 96 kali lipat tanpa menyentuh basis data SIPP kantor.
+- **Penyempurnaan Analisis Indeks Mirror:** Memastikan seluruh 12 tabel mirror teranalisis penuh setelah setiap sinkronisasi agar perencana kueri langsung memakai indeks komposit terbaru.
+- **Pembaruan 4 Buku Panduan PDF Resmi:** Menyelaraskan sampul dan blok kode buku panduan ke gaya editorial terbuka tanpa kotak hijau penuh maupun latar mint, serta memutakhirkan bab instalasi dan arsitektur teknis sesuai metode sinkronisasi mirror satu arah terbaru.
+
+---
+
+## Versi 3.5.16 — Rombak Halaman Awal & Tabel PDF Publikasi Eksekutif + Penyelarasan Judul Login
+- **Halaman Awal PDF Eksekutif Asimetris:** Merombak halaman pertama laporan PDF resmi menjadi masthead yudisial rata kiri dengan stempel kendali dokumen di kanan atas, garis aksen ganda Zamrud-Emas, dossier bar 4 kolom berlapis ivory, KPI ledger asimetris, serta susunan dua kolom sejajar untuk Klasifikasi Perkara dan Faktor Penyebab Perceraian Utama.
+- **Tabel Publikasi dengan Bar Proporsi Inline:** Menghapus header abu-abu generik, menggantinya dengan header tipografi transparan micro-tracked bergaris atas Zamrud, menambahkan bar distribusi proporsional inline pada rekap klasifikasi, alasan cerai, dan sebaran kecamatan, serta memisahkan sebaran kecamatan dan register perkara ke halaman tersendiri.
+- **Penyelarasan Judul Halaman Login:** Mengganti judul utama halaman masuk menjadi kepanjangan resmi **Analitik Statistik Pengadilan Agama**.
+
+---
+
+## Versi 3.5.15 — Portal Login Full-Bleed, Sumber Sinkronisasi Tunggal + Auto-Index DB Mirror, & Akurasi PDF Perkara
+- **Desain Ulang Halaman Login:** Menghadirkan tata letak dua kolom penuh di atas latar gedung dengan scrim Zamrud gelap, kartu autentikasi semi-transparan gelap, tombol utama emas, serta Cloudflare Turnstile mode gelap sambil mempertahankan seluruh alur 2FA, CAPTCHA lokal, dan identitas satker dinamis.
+- **Sumber Sinkronisasi Tunggal & Auto-Index DB Mirror:** Mengunci sumber data perkara pada basis data mirror lokal yang dipasok satu arah via agen push bertanda tangan kriptografis (tanpa port MySQL kantor terbuka ke internet), sekaligus memasang 15 indeks komposit kinerja tinggi + `ANALYZE TABLE` secara otomatis pada setiap siklus sinkronisasi.
+- **Akurasi Laporan PDF & Perhitungan Sumber Data:** Memperbaiki label pihak perkara kontensius (`lawan`) vs permohonan/voluntair (`&` atau tunggal), mengecualikan perkara permohonan dari kolom penggugat, menyaring perkara non-akta (Dicabut/Gugur/NO/Ditolak) dari hitungan alasan cerai publik, menambahkan seksi rekapitulasi faktor penyebab perceraian utama pada PDF, serta meluweskan tipografi PDF memakai pasangan Serif/Sans dan garis batu halus.
+- **Kesiapan Replikasi Satker:** Menghilangkan path hardcoded berkas state pada skrip agen sinkronisasi dan fallback nama satker pada footer dasbor.
+
+---
+
+## Versi 3.5.14 — Pembersihan Total Elemen Kotak/Pill, Gaya Editorial PDF Resmi, & Penguatan Sinkronisasi
+- **Pembersihan Elemen Kotak & Pill Lintas Halaman:** Menetralkan seluruh latar kotak berwarna hijau, krem, dan merah muda pada token tema, modal dokumentasi, panel keamanan, dan halaman bukti zona integritas menjadi garis aksen tipis dan tipografi datar yang tenang, serta memindahkan seluruh gradasi statis ke berkas gaya terpusat.
+- **Pembaruan Tata Letak PDF Resmi & 4 Buku Panduan:** Menyelaraskan tampilan cetak laporan PDF dasbor dan empat buku panduan resmi ke gaya editorial bergaris tipis yang bersih (tanpa kotak hijau, tanpa pill pastel, serta tabel horizontal rapi dengan penomoran halaman konsisten).
+- **Penguatan Keamanan Sinkronisasi & Bypass Darurat 2FA:** Menambahkan dukungan akun penulis terpisah untuk basis data mirror, pengamanan tanda tangan kriptografis berantai dengan penanda sekali pakai anti-ulang pada sinkronisasi 12 tabel lokal, serta pencatatan audit dan peringatan dasbor bila mode pemulihan darurat 2FA diaktifkan.
+
+---
+
+## Versi 3.5.13 — Poles Visual Seputar Perkara & Dukungan Tabel Jadwal Sidang
+- **Poles Visual Seputar Perkara:** Menyelaraskan warna grafik (Zamrud untuk tahun berjalan, abu batu netral untuk tahun pembanding, emas putus-putus untuk perkara lain), sumbu Y kelipatan bulat, dropdown perbandingan bersih tanpa aksen mint, tipografi editorial `Newsreader` + `Public Sans`, serta baseline sejajar pada tiga kartu perkara utama.
+- **Dukungan Tabel `perkara_jadwal_sidang`:** Menambahkan `perkara_jadwal_sidang` ke daftar tabel sinkronisasi (total 12 tabel) pada basis data mirror lokal.
+
+---
+
+## Versi 3.5.12 — Kompatibilitas Penuh Dump MySQL 5 pada Sinkronisasi SIPP
+- **Kompatibilitas Output MySQL 5:** Mengizinkan direktif standar `saved_cs_client` serta `DISABLE/ENABLE KEYS` khusus 11 tabel whitelist pada endpoint penerima sinkronisasi SIPP.
+- **Pencegahan False Reject Teks Perkara:** Mengabaikan isi string literal dan komentar kolom saat memindai kata kunci terlarang sehingga teks perkara yang mengandung tanda baca atau kata teknis umum tetap diterima dengan aman.
+
+---
+
+## Versi 3.5.11 — Perbaikan Pemuatan Konfigurasi Awal Sinkronisasi SIPP
+- **Perbaikan Pembacaan Token Sinkronisasi:** Memuat konfigurasi lingkungan lebih awal pada endpoint penerima sinkronisasi SIPP agar token, status produksi, dan daftar proxy tepercaya terbaca sejak awal permintaan.
+- **Dokumentasi Cadangan DB Mirror:** Memperjelas panduan penggunaan basis data mirror terpisah agar basis data SIPP Web tetap utuh sebagai cadangan rollback.
+
+---
+
+## Versi 3.5.10 — Push Sinkronisasi Langsung DB SIPP Lokal ke Hosting cPanel
+- **Sinkronisasi Otomatis Tanpa SIPP Web:** Menambahkan endpoint penerima HTTPS bertanda tangan kriptografis khusus 11 tabel pilihan yang dibutuhkan dasbor, lengkap dengan penyegaran otomatis tampilan data dan pembersihan cache statistik.
+- **Agen Pengirim Ringan untuk Server Linux Kantor:** Menambahkan skrip Bash otomatis yang kompatibel dengan MySQL 5 dan berjalan terjadwal via cron memakai akun basis data baca-saja tanpa membuka port basis data ke internet publik.
+
+---
+
+## Versi 3.5.9 — Penguatan Keamanan Proxy/IP, Akurasi Data & Label Editorial, serta Pembaruan 4 Buku Panduan Resmi
+- **Penguatan Keamanan & Kepatuhan UU PDP:** Memperketat validasi Pakta Integritas agar menolak nilai string non-persetujuan, memvalidasi header proxy tepercaya hanya dari loopback atau daftar proxy resmi, menyamakan respons penolakan kode verifikasi QR agar bebas enumerasi, memperketat validasi domain anti-bot Turnstile, dan mensterilkan awalan formula pada ekspor CSV data terbuka.
+- **Tampilan Wilayah Desa & Akurasi Label Dasbor:** Menampilkan nama desa sesuai kewenangan wilayah secara bawaan bagi instansi terkait, menyeragamkan label `Calon <17 Th` dan satuan calon pada dispensasi kawin, memformat angka desimal koma Indonesia secara konsisten, memisahkan menu *Register Induk* di sidebar tanpa sorotan ganda, serta menghadirkan *Ringkasan Naratif* sesuai permintaan.
+- **Poles Halaman Publik & 4 Buku Panduan Resmi:** Merapikan spasi periode, persentase koma Indonesia, garis dasar tiga kartu utama, navigasi panah serta gradasi tepi pada daftar instansi mitra, memperbarui 17 tangkapan layar terbaru, dan menerbitkan ulang empat buku panduan resmi PDF.
+
+---
+
+## Versi 3.5.8 — Integrasi Cloudflare Turnstile Anti-Bot (dengan Fallback CAPTCHA Lokal) & Pembersihan Kode Uji
+- **Cloudflare Turnstile Anti-Bot di Halaman Masuk:** Menyambungkan `TurnstileService` ke endpoint autentikasi (validasi token `≤2048` karakter, `action=login`, dan kecocokan hostname), memperbarui CSP untuk `https://challenges.cloudflare.com`, serta menambahkan widget Turnstile (`render=explicit`) di halaman login yang otomatis menggantikan CAPTCHA SVG lokal saat `TURNSTILE_ENABLED=true` di `.env` dan jatuh balik otomatis ke CAPTCHA lokal bila nonaktif.
+- **Pembersihan Total Referensi Lama:** Menghapus seluruh sisa referensi modul lama di berkas pengujian, komentar CSS, dan standar kode.
+
+---
+
+## Versi 3.5.7 — Token Desain Editorial Kertas Hangat, Primitif Zero-Shadow & Pembersihan Anti-Slop Lintas Halaman
+- **Token Semantik & Primitif UI Zero-Shadow:** Menambahkan 12 token status bernuansa kertas hangat (`--status-ok/warn/danger/neutral` + surface/border) di `theme.css`, menyeragamkan radius seluruh dialog, sheet, dropdown, alert, avatar, card, dan sidebar ke `2px` tanpa drop-shadow, serta memigrasikan seluruh warna dingin di halaman login ke token hangat.
+- **Pembersihan Kotak Bersarang, Chip Pastel & Tombol Baris Berulang:** Mengganti seluruh banner `border-l-2`/`border-l-4` pastel, kotak bersarang di *Evaluasi Kinerja*, chip kuning `+Ke-2` di *Faktor Penyebab*, tombol kotak berulang per baris di *Register Induk*, serta merapikan popup peta kecamatan menjadi daftar ledger datar berlebar proporsional.
+
+---
+
+## Versi 3.5.6 — Penyempurnaan UI Halaman Perkara (Anti-Slop Data-Dense) & Pemulihan Pustaka Panduan
+- **UI Halaman Perkara Lebih Tajam & Padat Data:** Menghilangkan baris filter kedua yang redundan pada kondisi default, meratakan toolbar pencarian & kuota buka masking di atas tabel Register Induk menjadi satu baris datar, serta mengganti kurva grafik tren bulanan yang terlalu melengkung dengan garis lurus tajam bertitik data.
+- **Pemulihan Pustaka Panduan (Manual Book):** Mengembalikan menu dan layanan *Pustaka Panduan* multi-versi lengkap dengan kontrol akses RBAC per peran (internal maupun instansi mitra).
+
+---
+
+## Versi 3.5.5 — Pemfokusan Ruang Lingkup ASTIPA & Pemangkasan Modul Non-Inti
+- **Pemangkasan Modul Non-Inti (~4.959 baris):** Menghapus modul operasional internal yang tumpang tindih dengan SIPP/KINSATKER (`Pantau PTSP & Putusan`, `Keuangan & Panjar`, `Sosio-Ekonomi & ASN`, `Upaya Hukum & Kualitas`), tab `Laporan & Analisis`, `Pustaka Panduan`, Survei IKM, Tunnel Helper, serta sisa halaman template bawaan (`apps`, `tasks`).
+- **Sidebar & Navigasi Lebih Ringkas:** Memfokuskan menu hanya pada inti ASTIPA (*Statistik & Layanan*, *Tata Kelola Mitra & UU PDP*, *Sistem & Regulasi* dengan satu pintu *Pedoman Regulasi*), sambil mempertahankan penuh dukungan **Federasi Multi-Satker / PTA**.
+
+---
+
+## Versi 3.5.4 — Tata Letak Editorial Peradilan V2, Penguatan Audit Keamanan, Metrik Akta Cerai & Penghapusan Onboarding
+- **Tata Letak Editorial Peradilan V2 (Ruang Kerja Internal):** Menerapkan pembaruan visual bergaya editorial resmi di seluruh ruang kerja terautentikasi — garis identitas emas-zamrud, kartu datar bergaris halus, baris filter 1-baris ringkas di desktop, tab garis bawah, palet grafik monokrom zamrud, panel *Catatan Anomali & Sorotan*, peta wilayah terintegrasi tabel peringkat kecamatan, serta penyeragaman tipografi dan radius komponen (`2px`).
+- **Penguatan Keamanan Lanjutan:** Memperketat validasi pengalihan pasca-login (*open redirect*) terhadap segmen jalur relatif, menormalisasi parameter kunci cache dasbor beserta pembersihan otomatis berkas cache kedaluwarsa (*garbage collection*), menyeragamkan respons perubahan email mitra agar anti-enumerasi, serta menambahkan lapisan cache dan header `Cache-Control` pada endpoint Open Data SDI.
+- **Metrik Akta Cerai (BHT) di Gerbang Publik:** Menambahkan sub-metrik jumlah **Akta Cerai** yang telah berkekuatan hukum tetap (BHT) pada kartu Perceraian di halaman depan agar publik dapat melihat perbandingan langsung antara beban perkara perceraian dan perceraian yang tuntas.
+- **Penghapusan Total Tutorial Onboarding & Daftar Periksa Awal:** Menghapus seluruh komponen tur interaktif, widget misi, kartu daftar periksa penyiapan awal, endpoint API onboarding, serta skema dan migrasi tabel `user_onboarding_progress` agar ruang kerja langsung siap pakai tanpa gangguan pop-up.
+
+---
+
 ## Versi 3.5.3 — Penguatan Keamanan Berlapis (Autentikasi, RBAC, Rate-Limiting & Minimisasi Data UU PDP)
 - **Isolasi Akses & Kewenangan Buka Masking:** Menolak metode HTTP selain `GET`/`POST` dan mengunci atribusi `as_instansi` di register buka masking, membatasi perubahan konfigurasi jaringan *remote* SIPP serta operasi DDL skema khusus untuk Administrator, memvalidasi cakupan kabupaten/kota pada pembaruan MoU mitra, dan mewajibkan pergantian kata sandi saat login pertama (`force_reset`) untuk akun yang baru dibuat Administrator.
 - **Penguatan Sesi, 2FA & Pemulihan Akun:** Memblokir perpanjangan sesi usang pada rotasi ID sesi berkala, melarang reset 2FA terhadap akun sendiri lewat jalur darurat admin serta mewajibkan verifikasi OTP segar sekali pakai, menonaktifkan perubahan otomatis kebijakan global 2FA oleh non-Administrator, mengikat sidik jari sesi seketika pasca-login, mencabut token perubahan email tertunda ketika kata sandi direset/diubah, dan mencegah enumerasi email pada akun mitra.
