@@ -4,6 +4,15 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.25 — Penyempurnaan Beranda Publik, 17 Foto Kartu Perkara 9:16, Alasan Perkara Non-Cerai SIPP, & Ekspor PDF Register Lengkap
+- **Beranda Publik & Statistik Perkara:** Grafik tren bulanan monotone cubic dengan area fill & titik data bulanan, dropdown tahun pembanding flat institutional, tabel 4 kolom CSS Grid rapi, 3 kartu foto ber-accordion dengan rincian rata-rata/bulan serta sebaran hingga 5 kabupaten/kota dinamis, modal *Cek detail* kaca zamrud transparan, Hero Slide 2 baru bebas artefak, serta optimasi `poster` & `prefers-reduced-motion` untuk koneksi daerah.
+- **17 Foto Kartu Perkara Netral (9:16):** Seluruh 17 klasifikasi perkara kini menggunakan seri fotografi *editorial still-life* 9:16 yang seragam, bebas wajah (aman UU PDP), dan bebas teks/logo satker (siap replikasi seluruh PA se-Indonesia).
+- **Perbaikan Persistensi Instansi Mitra (`Bank`):** Mengganti `array_replace_recursive` dengan penggabungan list-safe di `SettingsService` agar pilihan mitra yang di-uncheck tidak muncul kembali setelah pembaruan versi.
+- **Register Induk, Dispensasi Kawin, & Format Tanggal Indonesia:** Menyelaraskan seluruh tanggal tampilan ke format Indonesia, mengintegrasikan alasan terstruktur SIPP (`perkara_alasan_nikah`) untuk 6 perkara non-cerai, menyesuaikan drawer Dispensasi Kawin dengan UU No. 16/2019 & PERMA No. 5/2019, merapikan tabel Register Induk & label Cerai Talak/Gugat, serta menyederhanakan dropdown profil.
+- **Ekspor PDF & Excel:** PDF kini menyertakan lampiran Register Induk lengkap, sebaran geografis dinamis (Top Desa / Top Kecamatan / Lintas Kabupaten), watermark tanggal cetak tipis di setiap halaman, dan peringatan kerahasiaan UU PDP di footer; Excel ikut memuat alasan non-cerai & tanggal format Indonesia.
+
+---
+
 ## Versi 3.5.24 — Optimasi Paket Rilis Hosting (~4x Lebih Ringkas), Cache Video 1 Tahun, & Pembaruan Skrinsut 4 Buku Panduan
 - **Optimasi Ukuran Paket Rilis Hosting:** Mengecualikan berkas pengembangan, tangkapan layar mentah, dan arsip buku panduan versi lama dari paket distribusi hosting sehingga ukuran paket menyusut drastis dan proses pembaruan otomatis di satuan kerja berjalan jauh lebih cepat.
 - **Performa & Cache Media:** Menambahkan kebijakan cache 1 tahun untuk media video beranda/login/sidebar, dimensi eksplisit pada logo masthead, kompresi gambar hero seluler, serta membersihkan tautan ganda pada tampilan seluler.
