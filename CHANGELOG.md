@@ -4,11 +4,25 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.5.28 — Penyelarasan Data & Peran Federasi, Sinkronisasi 18 Tabel SIPP, & Tipografi Kartu Perkara Editorial
+- **Penyelarasan Data & Peran Federasi:** Menyelaraskan paket ringkasan federasi agar 100% bersumber dari data aktif satuan kerja (bebas data pribadi), memblokir akses instansi mitra ke hub federasi tingkat satuan kerja, serta mengunci cakupan wilayah provinsi pada tingkat Pengadilan Tinggi Agama.
+- **Kelengkapan Sinkronisasi Mirror SIPP (18 Tabel):** Menambahkan dukungan sinkronisasi alasan perkara non-cerai, referensi wilayah resmi hingga tingkat desa/kelurahan, dan data amar nafkah istri, dengan deteksi tabel otomatis yang aman untuk versi SIPP lama maupun baru.
+- **Tipografi Kartu Perkara & Panduan Instalasi:** Memperbesar judul pada kartu foto jenis perkara di beranda dengan huruf serif putih formal bergaya editorial, melengkapi tutorial pembangkitan kunci pengaman dan jadwal otomatis di Buku Panduan Instalasi, serta memperbarui 4 buku panduan PDF ke versi 3.5.28.
+
+---
+
+## Versi 3.5.27 — Penguatan Keamanan & Audit Mendalam, Perbaikan Analitik, & Pembaruan 4 Buku Panduan Ramah Awam
+- **Penguatan Keamanan & Rotasi Kunci:** Menambah dukungan verifikasi berlapis agar kode QR laporan resmi lama tetap sah saat kunci pengaman diganti berkala, pelacakan identitas kunci pada dokumen terverifikasi, peningkatan pengamanan otorisasi instansi asal, serta pembersihan konfigurasi lama yang sudah tidak terpakai.
+- **Perlindungan Audit, Akun, & Privasi:** Memperkuat verifikasi keutuhan rantai catatan audit, memperbaiki kesinambungan sesi setelah aktivasi verifikasi dua langkah (kode pengaman 6 digit), menerapkan kode pengaman terbaru sekali pakai untuk aksi sensitif manajemen pengguna, memperketat pemeriksaan alamat jaringan jarak jauh, serta menyamarkan nama desa mitra pada tajuk dokumen ekspor.
+- **Perbaikan Analitik, Ekspor, & Media Beranda:** Memperbaiki ketepatan penyimpanan sementara dasbor untuk filter multi-klasifikasi dan simulasi instansi, menyinkronkan seluruh filter lanjutan ke ekspor PDF dan Excel, memperbaiki perhitungan durasi akta cerai dan skor risiko, menambah jeda ketik otomatis pada pencarian, menyegarkan cache foto Hero dan 17 foto jenis perkara, serta membangun ulang 4 buku panduan PDF versi 3.5.27 dengan bahasa ramah awam.
+
+---
+
 ## Versi 3.5.26 — Filter Multi-Select Klasifikasi & Desa, Target Satker Dinamis, Peta Mode Gelap Bebas API Key, & Halaman Verifikasi Editorial
 - **Filter Multi-Select & Desa / Kelurahan:** Klasifikasi Perkara kini mendukung pemilihan multi-jenis (`IN (...)` dengan validasi RBAC/Casbin per item) dan filter Desa / Kelurahan dikembalikan pada bar filter utama — tersinkron penuh ke ekspor Excel & PDF.
 - **Target Rasio Penyelesaian per Satker:** Metrik `Target SEMA 85%` diganti menjadi `Target Satker {N}%` yang dapat dikonfigurasi secara persisten di server melalui Pengaturan Sistem (`50%–100%`, default `85%`), serta menghapus duplikasi metrik SEMA & memperbaiki bug `7370%` pada Sorotan Prioritas.
 - **Peta Sebaran Wilayah & Mode Gelap:** Mengganti tile CARTO mode gelap (`API KEY REQUIRED`) dengan OpenStreetMap gratis + raster dark paint, menambah pencarian cepat kecamatan, popup transparan ber-blur dengan tombol tutup besar + dukungan tombol `Esc`, serta memperbaiki lebar sidebar saat diciutkan.
-- **Kepatuhan Dispensasi Kawin & Halaman Verifikasi (`/verify`):** Memisahkan Calon Mempelai dan Pemohon Orang Tua/Wali pada ekspor PDF & Excel (PERMA No. 5/2019), serta memutakhirkan halaman `/verify` dengan masthead gelap, ledger editorial bersih, dan footer kaca transparan.
+- **Kepatuhan Dispensasi Kawin & Halaman Verifikasi:** Memisahkan Calon Mempelai dan Pemohon Orang Tua/Wali pada ekspor PDF & Excel (PERMA No. 5/2019), serta memutakhirkan halaman verifikasi dokumen dengan masthead gelap, ledger editorial bersih, dan footer kaca transparan.
 
 ---
 
