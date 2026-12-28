@@ -4,6 +4,13 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.6.0 — Penguatan Keamanan Berlapis, Perlindungan Data Pribadi, & Verifikasi Pembaruan Resmi
+- **Penguatan Penyimpanan Rahasia & Kata Sandi:** Memperbarui perlindungan data rahasia tersimpan ke standar penyandian modern yang tetap mengenali data lama secara otomatis, menambah dukungan lapisan pengaman tambahan untuk kata sandi akun, serta menghapus jejak data rahasia dari memori segera setelah selesai dipakai.
+- **Keamanan Pencarian, Ekspor, & Validasi Server:** Memindahkan pencarian dan ekspor data sensitif (seperti NIK, nama pihak, orang tua, dan akta cerai) agar tidak pernah muncul di alamat tautan peramban, membersihkan tampilan kata sandi sementara saat halaman ditutup, serta memperketat pembatasan panjang, format, dan metode permintaan di seluruh layanan data.
+- **Keutuhan Audit & Verifikasi Pembaruan Resmi:** Meningkatkan ketahanan segel berantai riwayat akses instansi mitra agar tahan modifikasi dengan tetap membaca catatan lama secara utuh, serta mengaktifkan verifikasi tanda tangan digital resmi pada paket pembaruan sistem sehingga hanya rilis sah yang dapat dipasang.
+
+---
+
 ## Versi 3.5.28 — Penyelarasan Data & Peran Federasi, Sinkronisasi 18 Tabel SIPP, & Tipografi Kartu Perkara Editorial
 - **Penyelarasan Data & Peran Federasi:** Menyelaraskan paket ringkasan federasi agar 100% bersumber dari data aktif satuan kerja (bebas data pribadi), memblokir akses instansi mitra ke hub federasi tingkat satuan kerja, serta mengunci cakupan wilayah provinsi pada tingkat Pengadilan Tinggi Agama.
 - **Kelengkapan Sinkronisasi Mirror SIPP (18 Tabel):** Menambahkan dukungan sinkronisasi alasan perkara non-cerai, referensi wilayah resmi hingga tingkat desa/kelurahan, dan data amar nafkah istri, dengan deteksi tabel otomatis yang aman untuk versi SIPP lama maupun baru.
