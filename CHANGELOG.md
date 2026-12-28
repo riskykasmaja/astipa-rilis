@@ -4,6 +4,11 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.6.11 — Perbaikan Pembersihan Memori Aman pada Hosting Tanpa Ekstensi Tambahan
+- **Perbaikan Layanan Masuk & Enkripsi Lintas Hosting:** Memperbaiki kendala gagal masuk pada server hosting yang memakai mode penyandian bawaan tanpa ekstensi tambahan, sehingga proses masuk akun, verifikasi dua langkah, dan seluruh layanan keamanan kembali berjalan normal.
+
+---
+
 ## Versi 3.6.1 — Dukungan Penuh Penyandian Modern & Tanda Tangan Digital di Seluruh Hosting
 - **Kesiapan Lintas Hosting Satuan Kerja:** Menambahkan dukungan pengamanan bawaan tanpa bergantung pada pengaturan tambahan server hosting, sehingga perlindungan data rahasia modern, pembersihan memori sensitif, dan pemeriksaan keaslian tanda tangan digital paket pembaruan tetap aktif penuh di berbagai konfigurasi layanan web.
 - **Pelaporan Status Kepatuhan Lebih Jelas:** Menampilkan keterangan mode perlindungan aktif secara akurat pada menu Rapor Kepatuhan Keamanan agar pimpinan dan pengelola langsung mengetahui status pengamanan server.
