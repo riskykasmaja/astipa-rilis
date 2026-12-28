@@ -4,6 +4,12 @@ Dokumen ini memuat perjalanan pengembangan sistem **Analitik Statistik Pengadila
 
 ---
 
+## Versi 3.6.1 — Dukungan Penuh Penyandian Modern & Tanda Tangan Digital di Seluruh Hosting
+- **Kesiapan Lintas Hosting Satuan Kerja:** Menambahkan dukungan pengamanan bawaan tanpa bergantung pada pengaturan tambahan server hosting, sehingga perlindungan data rahasia modern, pembersihan memori sensitif, dan pemeriksaan keaslian tanda tangan digital paket pembaruan tetap aktif penuh di berbagai konfigurasi layanan web.
+- **Pelaporan Status Kepatuhan Lebih Jelas:** Menampilkan keterangan mode perlindungan aktif secara akurat pada menu Rapor Kepatuhan Keamanan agar pimpinan dan pengelola langsung mengetahui status pengamanan server.
+
+---
+
 ## Versi 3.6.0 — Penguatan Keamanan Berlapis, Perlindungan Data Pribadi, & Verifikasi Pembaruan Resmi
 - **Penguatan Penyimpanan Rahasia & Kata Sandi:** Memperbarui perlindungan data rahasia tersimpan ke standar penyandian modern yang tetap mengenali data lama secara otomatis, menambah dukungan lapisan pengaman tambahan untuk kata sandi akun, serta menghapus jejak data rahasia dari memori segera setelah selesai dipakai.
 - **Keamanan Pencarian, Ekspor, & Validasi Server:** Memindahkan pencarian dan ekspor data sensitif (seperti NIK, nama pihak, orang tua, dan akta cerai) agar tidak pernah muncul di alamat tautan peramban, membersihkan tampilan kata sandi sementara saat halaman ditutup, serta memperketat pembatasan panjang, format, dan metode permintaan di seluruh layanan data.
